@@ -1,9 +1,9 @@
 # Licenze / Licenses
 
-Ogni file di questo archivio è libero. Le persone e gli alberi sono **CC0 1.0** (dominio pubblico, https://creativecommons.org/publicdomain/zero/1.0/legalcode).
+Ogni file di questo archivio è libero. Le persone, gli alberi e i fondi sono **CC0 1.0** (dominio pubblico, https://creativecommons.org/publicdomain/zero/1.0/legalcode).
 I **128 modelli in `modelli/`** (veicoli e oggetti scaricati da Sketchfab e adattati da noi) sono **CC-BY 4.0** (https://creativecommons.org/licenses/by/4.0/):
 si possono usare anche a fini commerciali **citando l'autore** (nome, titolo originale e pagina sono nella tabella sotto, per ogni file) e dicendo che sono stati modificati.
-Every file in this archive is free. People and trees are **CC0 1.0** (public domain dedication). The **128 models in `modelli/`** (vehicles and objects downloaded from Sketchfab and adapted by us) are **CC-BY 4.0**:
+Every file in this archive is free. People, trees and backgrounds are **CC0 1.0** (public domain dedication). The **128 models in `modelli/`** (vehicles and objects downloaded from Sketchfab and adapted by us) are **CC-BY 4.0**:
 free to use, also commercially, **with credit to the author** (name, original title and page are in the table below, file by file) and a note that they were modified.
 
 - **MakeHuman**: i pezzi usati (base hm08, forme, pesi, capelli, sopracciglia, ciglia, vestiti, scarpe, pelli) sono «core assets» di
@@ -12,6 +12,8 @@ free to use, also commercially, **with credit to the author** (name, original ti
   dichiara `CC0` in testa ed è segnato `"license": "CC0"` nel pacchetto `makehuman_system_assets`. Il **codice** di MakeHuman
   (AGPL) e di MPFB (GPL) **non** è in questo archivio: è stato usato solo come strumento per produrre i file.
 - **Poly Haven**: gli alberi sono modelli di https://polyhaven.com, tutti CC0 (https://polyhaven.com/license), alleggeriti da noi.
+- **Fondi** (`fondi/`, dal tag `v4`): 10 cieli e fondali, versioni leggere delle immagini «tonemapped» di HDRI di Poly Haven, tutti CC0
+  (https://polyhaven.com/license): autore e pagina di ognuno nella tabella. / *Backgrounds: lightened versions of CC0 Poly Haven HDRIs; author and page of each in the table.*
 - **Pezzi fatti da noi** (barbe, testa rasata, i completi `gonna-d1` e `abito-d1` senza le scarpe, le maschere, le miniature, le
   figure leggere delle comparse in quanto unione, le pelli in quanto ritocco): Sanmartinouno Srl li dedica al dominio pubblico
   con **CC0 1.0**, come i pezzi da cui sono partiti. / *Pieces made by us are dedicated to the public domain under CC0 1.0.*
@@ -27,6 +29,16 @@ Fonte dei pezzi MakeHuman / Source of the MakeHuman pieces: https://github.com/m
 | `alberi/island_tree_02.glb` | Poly Haven, island_tree_02 (https://polyhaven.com/a/island_tree_02) | Rob Tuytel, Rico Cilliers | CC0 1.0 | alleggerito da noi (triangoli ridotti, immagini a 1024 px, un GLB solo, messo in piedi) |
 | `alberi/pine_sapling_small.glb` | Poly Haven, pine_sapling_small (https://polyhaven.com/a/pine_sapling_small) | Rob Tuytel, Rico Cilliers | CC0 1.0 | alleggerito da noi (triangoli ridotti, immagini a 1024 px, un GLB solo, messo in piedi) |
 | `alberi/searsia_burchellii.glb` | Poly Haven, searsia_burchellii (https://polyhaven.com/a/searsia_burchellii) | James Ray Cock, Jenelle van Heerden | CC0 1.0 | alleggerito da noi (triangoli ridotti, immagini a 1024 px, un GLB solo, messo in piedi) |
+| `fondi/autumn_park.jpg` | Poly Haven, autumn_park (https://polyhaven.com/a/autumn_park) | Sergej Majboroda | CC0 1.0 | versione leggera: fascia attorno all'orizzonte su un cilindro (8192 × 1173, JPEG) |
+| `fondi/belfast_sunset_puresky.jpg` | Poly Haven, belfast_sunset_puresky (https://polyhaven.com/a/belfast_sunset_puresky) | Dimitrios Savva, Greg Zaal, Jarod Guest | CC0 1.0 | versione leggera (panorama 4096 × 2048, JPEG) |
+| `fondi/fish_hoek_beach.jpg` | Poly Haven, fish_hoek_beach (https://polyhaven.com/a/fish_hoek_beach) | Greg Zaal, Rico Cilliers | CC0 1.0 | versione leggera: fascia attorno all'orizzonte su un cilindro (8192 × 1173, JPEG) |
+| `fondi/kloofendal_43d_clear_puresky.jpg` | Poly Haven, kloofendal_43d_clear_puresky (https://polyhaven.com/a/kloofendal_43d_clear_puresky) | Greg Zaal | CC0 1.0 | versione leggera (panorama 4096 × 2048, JPEG) |
+| `fondi/kloofendal_48d_partly_cloudy_puresky.jpg` | Poly Haven, kloofendal_48d_partly_cloudy_puresky (https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky) | Greg Zaal, Jarod Guest | CC0 1.0 | versione leggera (panorama 4096 × 2048, JPEG) |
+| `fondi/kloofendal_overcast_puresky.jpg` | Poly Haven, kloofendal_overcast_puresky (https://polyhaven.com/a/kloofendal_overcast_puresky) | Greg Zaal | CC0 1.0 | versione leggera (panorama 4096 × 2048, JPEG) |
+| `fondi/meadow_2.jpg` | Poly Haven, meadow_2 (https://polyhaven.com/a/meadow_2) | Sergej Majboroda | CC0 1.0 | versione leggera: fascia attorno all'orizzonte su un cilindro (8192 × 1173, JPEG) |
+| `fondi/qwantani_night_puresky.jpg` | Poly Haven, qwantani_night_puresky (https://polyhaven.com/a/qwantani_night_puresky) | Greg Zaal, Jarod Guest | CC0 1.0 | versione leggera (panorama 4096 × 2048, JPEG) |
+| `fondi/shanghai_bund.jpg` | Poly Haven, shanghai_bund (https://polyhaven.com/a/shanghai_bund) | Greg Zaal | CC0 1.0 | versione leggera: fascia attorno all'orizzonte su un cilindro (8192 × 1173, JPEG) |
+| `fondi/venetian_crossroads.jpg` | Poly Haven, venetian_crossroads (https://polyhaven.com/a/venetian_crossroads) | Greg Zaal, Rico Cilliers | CC0 1.0 | versione leggera: fascia attorno all'orizzonte su un cilindro (8192 × 1173, JPEG) |
 | `modelli/o3_abete_stilizzato_1.glb` | «Low Poly Trees Free» https://sketchfab.com/3d-models/low-poly-trees-free-6a2952e0ebdd41fa93cefda6ae0a4102 (qui: «Abete stilizzato 1») | Nicholas-3D | CC-BY 4.0 | modificato: separato, alleggerito e riscalato |
 | `modelli/o3_abete_stilizzato_2.glb` | «Low Poly Trees Free» https://sketchfab.com/3d-models/low-poly-trees-free-6a2952e0ebdd41fa93cefda6ae0a4102 (qui: «Abete stilizzato 2») | Nicholas-3D | CC-BY 4.0 | modificato: separato, alleggerito e riscalato |
 | `modelli/o3_abete_stilizzato_3.glb` | «Low Poly Trees Free» https://sketchfab.com/3d-models/low-poly-trees-free-6a2952e0ebdd41fa93cefda6ae0a4102 (qui: «Abete stilizzato 3») | Nicholas-3D | CC-BY 4.0 | modificato: separato, alleggerito e riscalato |
